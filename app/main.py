@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Depends, HTTPException
 from app.db.database import engine, Base, get_db, AsyncSession
 from fastapi.middleware.cors import CORSMiddleware
-from app.schemas.user import UserResponse, UserCreate
+from app.schemas.schemauser import UserResponse, UserCreate
 from sqlalchemy import select
 from app.models.user import User
 
